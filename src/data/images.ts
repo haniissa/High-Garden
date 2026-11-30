@@ -57,7 +57,7 @@ export const IMAGES = {
     fallbackGradient: 'from-[#432b00] via-[#99461c] to-[#be8f47]',
   },
   tenderloin: {
-    src: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDeK-yk639qmqTmBd6jJjfd0kZ4TK3XVSH8zjJuZlAKAvg6eCelmk72Bm7eDCN-XQJ9qrv4ZvZesTPlRwhy_fGx7Kz38KQFTyAxlnNJLcxr9ndkJIZv6eWDbdh7wcS3knsuUW2MZPBRJ-oTeuJrBhLZdvJxKmx5Ihc_fi5TCEj399FgEdn9nksIo-ypGWrPBVXMceNL6NlQSFExDTM8eWg5A8RLBBbDbsY_Vco_OGjH',
+    src: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBXKysW3YKw-HNQesrYtlcrJxrcmFxKInuYicRUxTjLXfor3PQCyBE8sQtn9jej9RCdG5eOM7TuJDRzfSPFxK_m058p5Q0T94Sr_AnOEmfd2676FV06yg2IrazH0AvF4qYDsqzotYcg81fUr0WoVFSBeBp1NiktYHMsQ4ox1_QZPi_lBvOqTL9JOdly3QCmNcq7-66ZV6zhsMwOFA9VXSOEtHNEVjHajrA24FLUjemR6rk-sE_htBvEmQ',
     alt: {
       en: 'Succulent grilled beef tenderloin steak garnished with fresh rosemary sprig, served with velvety mashed potatoes, roasted vegetables, and peppercorn sauce',
       ar: 'شريحة لحم تندرلوين مشوية مع إكليل الجبل والخضار المشوية وبوريه البطاطا الناعمة',
