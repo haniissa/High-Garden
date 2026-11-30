@@ -1,0 +1,6 @@
+{
+  "name": "High Garden Rooftop",
+  "description": "Luxury botanical rooftop dining, interactive seasonal menu, and instant table reservations in Jabal Amman — powered by HonoJS and DaisyUI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

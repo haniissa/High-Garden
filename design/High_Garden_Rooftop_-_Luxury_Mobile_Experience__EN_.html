@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;background-color:#fcf9f3;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container-high": "#ebe8e2", "secondary-container": "#ff9564", "on-tertiary-fixed": "#291800", "on-secondary-container": "#762c02", "on-tertiary-fixed-variant": "#614000", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#f2be71", "on-tertiary": "#ffffff", "primary-fixed": "#ccead1", "tertiary-fixed": "#ffddb1", "on-surface-variant": "#424843", "secondary-fixed": "#ffdbcd", "error": "#ba1a1a", "surface-container": "#f0eee8", "secondary-fixed-dim": "#ffb595", "inverse-primary": "#b1ceb5", "on-primary": "#ffffff", "outline": "#737972", "primary-container": "#1c3524", "on-primary-fixed-variant": "#334c3a", "surface-dim": "#dcdad4", "surface-bright": "#fcf9f3", "outline-variant": "#c2c8c0", "on-secondary": "#ffffff", "on-secondary-fixed": "#360f00", "inverse-on-surface": "#f3f0ea", "on-tertiary-container": "#be8f47", "on-error": "#ffffff", "surface-container-highest": "#e5e2dc", "primary": "#062010", "surface-variant": "#e5e2dc", "on-secondary-fixed-variant": "#7a3005", "inverse-surface": "#31312d", "primary-fixed-dim": "#b1ceb5", "tertiary-container": "#432b00", "surface-tint": "#4a6451", "on-error-container": "#93000a", "background": "#fcf9f3", "error-container": "#ffdad6", "on-primary-fixed": "#072011", "tertiary": "#281800", "on-background": "#1c1c18", "secondary": "#99461c", "surface-container-low": "#f6f3ed", "on-primary-container": "#829e88", "on-surface": "#1c1c18", "surface": "#fcf9f3" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "gutter-mobile": "1rem", "space-xl": "3rem", "space-sm": "0.5rem", "margin-mobile": "1.25rem", "space-2xl": "4.5rem", "space-lg": "1.75rem", "space-xs": "0.25rem", "gutter": "1.5rem", "margin": "3rem" }, fontFamily: { "headline-md": ["EB Garamond"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["EB Garamond"], "display": ["EB Garamond"], "title-md": ["Plus Jakarta Sans"], "headline-xl": ["EB Garamond"], "headline-sm": ["EB Garamond"], "label-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["EB Garamond"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-md": ["28px", { lineHeight: "36px", fontWeight: "500" }], "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "700" }], "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }], "headline-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "600" }], "display": ["56px", { lineHeight: "64px", letterSpacing: "-0.02em", fontWeight: "500" }], "title-md": ["18px", { lineHeight: "26px", fontWeight: "600" }], "headline-xl": ["44px", { lineHeight: "52px", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-sm": ["22px", { lineHeight: "28px", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.05em", fontWeight: "600" }], "headline-lg-mobile": ["30px", { lineHeight: "38px", fontWeight: "600" }], "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Navigation Menu" class="w-11 h-11 flex items-center justify-center rounded-lg text-primary hover:bg-primary-container/10 active:scale-95 transition-all"><span class="material-symbols-outlined text-[24px]">menu</span></button><div class="flex flex-col leading-none"><span class="font-headline-sm text-headline-sm text-primary tracking-normal leading-tight font-serif">High Garden</span><span class="font-label-sm text-[9px] uppercase tracking-[0.16em] text-secondary font-bold">Rooftop Lounge &amp; Dining</span></div></div><div class="flex items-center gap-space-xs"><a aria-label="Call Concierge" class="w-11 h-11 flex items-center justify-center rounded-lg text-primary hover:bg-primary-container/10 active:scale-95 transition-all" href="tel:+96265900000"><span class="material-symbols-outlined text-[22px]">call</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1 shadow-[0_4px_12px_-2px_rgba(28,53,36,0.18)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- Editorial Hero Visual & Teaser -->
+<section class="relative w-full px-margin-mobile pt-space-md">
+<div class="relative w-full rounded-xl overflow-hidden shadow-xl aspect-[4/5] bg-surface-container-high">
+<img alt="High Garden rooftop pergola with sweeping Amman views" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjCXRCq5moMfIU9AG3j6vWY5i4mfT9D1H1BpBzS5cPIvThQp5DYGAfWpg6_3JVakF7OP1wC7JAuTm0KHAixE8IpkQWk9KKz6MU4cXhhwoIHQBIv4JiBxpIGEgUcGGX5-HJo-O6g87d8mzv9mgIpK_6Mo3o5cmIIKCxHHh09CyJrQNR87iJ47hy8cuNRnatdnjzYCyzBnQcHNfUwT89g_BmZFJdyiKtYuNakwe_n4VcVlUIdZe0aAJgUg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<!-- Top floating awards chip -->
+<div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+<div class="flex items-center gap-1.5 bg-surface/90 backdrop-blur-md px-3 py-1.5 rounded-full shadow-md">
+<span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-primary tracking-wider uppercase">4.8 · 850+ Reviews</span>
+</div>
+<div class="bg-primary-container/85 text-on-primary backdrop-blur-md px-2.5 py-1 rounded-full font-label-sm text-[10px] tracking-widest uppercase">
+          Jabal Amman
+        </div>
+</div>
+<!-- Hero Bottom Copy Overlay -->
+<div class="absolute bottom-0 inset-x-0 p-5 flex flex-col gap-2">
+<span class="font-label-sm text-secondary-fixed uppercase tracking-[0.2em] font-semibold text-xs">Botanical Rooftop Dining</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-surface-container-lowest font-serif leading-tight">
+          Where Amman’s Sky Meets Lush Verdant Calm
+        </h2>
+<p class="font-body-sm text-surface-container-low text-xs line-clamp-2 mt-0.5">
+          Handcrafted Mediterranean mezze, prime wood-fired cuts, and botanical mocktails elevated above the historic 5th Circle hills.
+        </p>
+<div class="flex items-center gap-2 pt-2">
+<a class="flex-1 bg-secondary text-on-secondary py-3 px-4 rounded-lg font-label-md text-label-md uppercase tracking-wider text-center active:scale-95 transition-all shadow-md" href="#quick-reserve">
+            Reserve Table
+          </a>
+<a class="bg-surface/90 text-primary py-3 px-4 rounded-lg font-label-md text-label-md uppercase tracking-wider text-center active:scale-95 transition-all backdrop-blur-md" href="#culinary-gallery">
+            View Menu
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- TripAdvisor Recognition Banner -->
+<section class="px-margin-mobile pt-space-md">
+<div class="bg-surface-container rounded-xl p-4 flex items-center gap-4 shadow-sm">
+<div class="w-16 h-16 shrink-0 rounded-lg overflow-hidden bg-surface-container-highest flex items-center justify-center">
+<img alt="TripAdvisor Travelers' Choice badge" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwp9BL8WaWiod9tsPmmus0PtZt89TiAOOaXl6Bv9r292UajPyD6Z9yNZRY_35KCg5jkeJMdvlt9oIQh06eEP5bIaHeLTcdPSLDkzwNq1gMZ5GEk9aRmyF4lraS5-gOn8nuKhXklQBZ3v7vAObsW47HizIMty96-4YQj5646bnEJU2yhN6vLIIJ8Njn5egrhhWYFoDdt1JCI2fyDWxdEJI-dDev7pmY0YMFPJIBIY5c7034BUFJo1K3sA"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="font-label-sm text-[10px] tracking-wider uppercase font-bold">2023 Travelers’ Choice</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-serif leading-snug truncate">
+          Top 10% Restaurants Worldwide
+        </h3>
+<p class="font-body-sm text-on-surface-variant text-xs mt-0.5">
+          Celebrated by global travelers for elevated culinary craft &amp; service.
+        </p>
+</div>
+</div>
+</section>
+<!-- Interactive Reservation Card (High Conversion Focal Point) -->
+<section class="px-margin-mobile pt-space-lg" id="quick-reserve">
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-xl flex flex-col gap-4">
+<div class="flex items-center justify-between pb-1">
+<div class="flex flex-col">
+<span class="font-label-sm text-secondary font-bold text-[10px] tracking-widest uppercase">Instant Confirmation</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-serif">Reserve Your High Garden Table</h3>
+</div>
+<div class="w-9 h-9 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">table_restaurant</span>
+</div>
+</div>
+<!-- Quick Date Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-on-surface-variant text-[11px] uppercase tracking-wider">Date &amp; Moment</label>
+<div class="relative bg-surface-container-low rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">calendar_today</span>
+<div>
+<p class="font-title-md text-sm font-semibold text-primary">Tonight, Sunset Special</p>
+<p class="font-body-sm text-xs text-on-surface-variant">Golden Hour Seating (06:00 PM – 08:30 PM)</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Guests Selector & Time Grid -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-on-surface-variant text-[11px] uppercase tracking-wider">Party Size</label>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">group</span>
+<span class="font-body-md text-sm font-semibold text-primary">2 Guests</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">unfold_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-on-surface-variant text-[11px] uppercase tracking-wider">Time Slot</label>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">schedule</span>
+<span class="font-body-md text-sm font-semibold text-primary">07:30 PM</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Seating Zone Preference -->
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-on-surface-variant text-[11px] uppercase tracking-wider">Seating Area Experience</label>
+<div class="grid grid-cols-3 gap-2" id="zone-chips">
+<button class="zone-pill active-zone py-2 px-1 text-center rounded-lg bg-primary text-on-primary font-label-sm text-[10px] uppercase font-bold tracking-wider transition-all" type="button">
+            Skyline Edge
+          </button>
+<button class="zone-pill py-2 px-1 text-center rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-[10px] uppercase font-bold tracking-wider transition-all" type="button">
+            Canopy Pergola
+          </button>
+<button class="zone-pill py-2 px-1 text-center rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-[10px] uppercase font-bold tracking-wider transition-all" type="button">
+            Lounge Booth
+          </button>
+</div>
+</div>
+<!-- Action Confirmation -->
+<div class="flex flex-col gap-2 pt-1">
+<button class="w-full bg-secondary hover:bg-on-secondary-container text-on-secondary py-3.5 rounded-lg font-label-md text-label-md uppercase tracking-wider text-center shadow-md active:scale-98 transition-all flex items-center justify-center gap-2" type="button">
+<span>Confirm Rooftop Table</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<p class="text-center font-body-sm text-[11px] text-on-surface-variant">
+          Instant Rooftop Reservation • Free Cancellation up to 2 hrs prior
+        </p>
+<a class="flex items-center justify-center gap-1.5 py-1 text-primary text-center font-label-sm text-xs font-semibold hover:underline" href="https://wa.me/96265900000">
+<span class="material-symbols-outlined text-secondary text-[16px]">chat</span>
+<span>Prefer WhatsApp? Direct VIP Booking</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Atmosphere Dual Vignette -->
+<section class="px-margin-mobile pt-space-lg flex flex-col gap-3">
+<div class="flex items-end justify-between">
+<div>
+<span class="font-label-sm text-secondary uppercase tracking-[0.16em] font-semibold text-xs">Botanical Haven</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-serif">Dual Rooftop Atmospheres</h3>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Daily 9 AM – 1 AM</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<!-- Vignette 1: Botanical Lounge -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="h-44 w-full relative bg-surface-container-high">
+<img alt="High Garden rooftop illuminated lush botanical wall and teak furniture" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD26WiKKhjrzCVYKWZ5nsYYj4F7MMaFJDKSb_NiG9WsgQ7QAL3pigws2iaiLxLS6vvXPYClPUWBVXziqmgzxXNGZ0yZ5OhqB6JI5eUzvN4dFVb_feTlrqRab5VwPEcmUm29iFvgL85IC0GQ0Os8SMrkyvzlVUTGMpXsYxGz_xK755NArANehD5kR4P3ctaP68QoV3FQY-9yTwqCmaFK9bnN7ezF8B-rAksQdJDfMkh110EVWesG0xpQog"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<span class="absolute bottom-2 left-2 bg-surface/90 text-primary px-2 py-0.5 rounded text-[10px] font-label-sm font-bold uppercase tracking-wider">
+            Garden Canopy
+          </span>
+</div>
+<div class="p-3 flex flex-col">
+<h4 class="font-title-md text-sm font-serif text-primary">Sunlit Veranda</h4>
+<p class="font-body-sm text-xs text-on-surface-variant mt-1 line-clamp-2">
+            Pergola foliage, soft breeze, and panoramic city vistas.
+          </p>
+</div>
+</div>
+<!-- Vignette 2: Twilight & Evenings -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="h-44 w-full relative bg-surface-container-high">
+<img alt="Amber sunset and fairy-lit dining terrace at High Garden" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_ZMSLsOHo913kXPe8Tg0kQUfs-ZLPIELNIyrQGFx5icw0DLG6IHwYevxxV-E-RE1V8kwSOfNVwL9U4wHLA_k3S2yHx9Swp-yAZToQGm5M52aW0blgYF_-pFtV4C45ppS5eiHwia1U-y9VgChssdqo9988L0W5p6Xcn4F3K0vVUc8jGeWX_lXzu_6EE1lDi94ZNTnDOfDOSu7z2XD1mDongaCw45u3lnXBuqh8uYvATnX8X_BLm29cVQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<span class="absolute bottom-2 left-2 bg-secondary text-on-secondary px-2 py-0.5 rounded text-[10px] font-label-sm font-bold uppercase tracking-wider">
+            Amber Twilight
+          </span>
+</div>
+<div class="p-3 flex flex-col">
+<h4 class="font-title-md text-sm font-serif text-primary">Lantern Nights</h4>
+<p class="font-body-sm text-xs text-on-surface-variant mt-1 line-clamp-2">
+            Warm glow, acoustic chill, craft elixirs, and rooftop mezze.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Culinary Showcase & Menus -->
+<section class="px-margin-mobile pt-space-lg flex flex-col gap-4" id="culinary-gallery">
+<div>
+<span class="font-label-sm text-secondary uppercase tracking-[0.16em] font-semibold text-xs">Artisanal Gastronomy</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-serif">Curated Culinary Highlights</h3>
+</div>
+<!-- Morning Breakfast & Manaqeesh Hero Banner -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="h-48 w-full relative bg-surface-container-high">
+<img alt="Full Mediterranean morning breakfast spread with fresh labneh, olives, and artisan breads" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD12dNkRoeTbB_UFHDl9cTYy_YNQZKDQpYzTFHaUPUevQfReDabmOmxA0-hujRCcySzjuI2vGGtzckwPQdk0RY_e2MkXRge4yUqSuuxSOkTlAdYKd8C3cVoIRt_d9kz3gg2q9JGXbcCqWMaTWsz9W1MR4mtKwQPkidzcEAgjZoc87Unu1EyJZ3JP5FhKus5Z71BDjXhHakNsNCTFKsw_uc-yBflNrfMrlyrZRNmQY2tvPbaWGi13vihg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/85 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-end justify-between">
+<div class="text-surface-container-lowest">
+<span class="font-label-sm text-[10px] text-tertiary-fixed font-bold uppercase tracking-widest">Served 9:00 AM – 2:00 PM</span>
+<h4 class="font-title-md text-base font-serif">Mediterranean Morning Table</h4>
+</div>
+<span class="bg-secondary text-on-secondary px-2.5 py-1 rounded text-xs font-semibold">Specialty</span>
+</div>
+</div>
+<!-- Traditional Stone Oven Manaqeesh Highlights -->
+<div class="p-4 flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-xs font-bold uppercase tracking-wider text-primary">Artisan Manaqeesh Selection</span>
+<span class="font-label-sm text-[11px] text-secondary font-bold">Stone Oven Baked</span>
+</div>
+<div class="grid grid-cols-1 gap-2 pt-1">
+<div class="bg-surface-container rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-sm text-primary font-serif">Green Thyme &amp; Halloumi</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Fresh wild thyme leaves, melted Nabulsi cheese</span>
+</div>
+<span class="font-title-md text-sm font-bold text-secondary">4.00 JOD</span>
+</div>
+<div class="bg-surface-container rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-sm text-primary font-serif">Kashkaval &amp; Smoked Turkey</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Aged Bulgarian kashkaval, shaved smoked turkey</span>
+</div>
+<span class="font-title-md text-sm font-bold text-secondary">4.50 JOD</span>
+</div>
+<div class="bg-surface-container rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-sm text-primary font-serif">Traditional Wild Thyme (Za'atar)</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Jordanian mountain za'atar, cold-pressed olive oil</span>
+</div>
+<span class="font-title-md text-sm font-bold text-secondary">3.00 JOD</span>
+</div>
+<div class="bg-surface-container rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-sm text-primary font-serif">Halloumi &amp; Cherry Tomato</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Charred cherry tomatoes, fresh mint garnish</span>
+</div>
+<span class="font-title-md text-sm font-bold text-secondary">4.00 JOD</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Evening Entrees & Botanical Elixirs Cards -->
+<div class="flex flex-col gap-3">
+<!-- Entree 1: Beef Tenderloin -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex items-center gap-3 p-3">
+<div class="w-24 h-24 shrink-0 rounded-lg overflow-hidden bg-surface-container-high">
+<img alt="Prime grilled beef tenderloin with rosemary, roasted vegetables, and silky mashed potatoes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXKysW3YKw-HNQesrYtlcrJxrcmFxKInuYicRUxTjLXfor3PQCyBE8sQtn9jej9RCdG5eOM7TuJDRzfSPFxK_m058p5Q0T94Sr_AnOEmfd2676FV06yg2IrazH0AvF4qYDsqzotYcg81fUr0WoVFSBeBp1NiktYHMsQ4ox1_QZPi_lBvOqTL9JOdly3QCmNcq7-66ZV6zhsMwOFA9VXSOEtHNEVjHajrA24FLUjemR6rk-sE_htBvEmQ"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-title-md text-sm font-serif text-primary truncate">Herb Butter Tenderloin</h4>
+<span class="font-title-md text-sm font-bold text-secondary shrink-0">18.50 JOD</span>
+</div>
+<p class="font-body-sm text-xs text-on-surface-variant line-clamp-2 mt-0.5">
+            Char-grilled prime beef filet, rich pan jus, seasonal farm vegetables &amp; velvety mashed potato.
+          </p>
+<span class="font-label-sm text-[10px] text-secondary font-semibold uppercase mt-1">Chef's Signature</span>
+</div>
+</div>
+<!-- Entree 2: Crispy Chicken Fingers -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex items-center gap-3 p-3">
+<div class="w-24 h-24 shrink-0 rounded-lg overflow-hidden bg-surface-container-high">
+<img alt="Golden crispy chicken bites with artisan smoked paprika and garlic dipping sauces" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBMK9aGPSUJQnkpgk7h6KnHiazp7EqeGmtwKjRcWgaRPsYshihgHFmvzziLZWyebBOmQeAyM6evURWjn9D9k8oLjPT6TzdjnPJW8-IJpdbueseq8IvUkG5RlwOG5eWwEpq2fqOcS6x-KhxLEwBPFpLfDy-f71KFH49yC2IG-PgkmN9CL8jaEBVlsBmtiniS5xSetOOos3H1dkgpR-O8MflSLBwCoe0ms4QqLSaVxz6Xc2mTx9_PIs29w"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-title-md text-sm font-serif text-primary truncate">Golden Crispy Bites</h4>
+<span class="font-title-md text-sm font-bold text-secondary shrink-0">7.50 JOD</span>
+</div>
+<p class="font-body-sm text-xs text-on-surface-variant line-clamp-2 mt-0.5">
+            Crispy hand-breaded chicken tenders served with house smoked pepper and garlic aioli sauces.
+          </p>
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase mt-1">Evening Tapas</span>
+</div>
+</div>
+<!-- Drink: Botanical Mocktail -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex items-center gap-3 p-3">
+<div class="w-24 h-24 shrink-0 rounded-lg overflow-hidden bg-surface-container-high">
+<img alt="Layered passionfruit and wild blackberry cooler with mint and fresh citrus" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBCtUPj40_u67XVBtFnvAilhV3ieho1pmkVO0HV9XwQmsVHU1zbd9Ulo8MfvERYoGqOJiJkrVv9d0FbqlK1WLSc7IA4JEPs7Co8YqygacFJAUV6A_oBw03b_PeZC_luVY2A6xGXSIyLjii4udValvE259KBp9cVSRYsYutfAwpPBzrhGnqcdsNXEUSklw7XR_TPMiJwz-Kx_xAi8j3-2v5PzF19T1MkC_dGWSpnb2msQkqFBQD51kr_w"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-title-md text-sm font-serif text-primary truncate">High Garden Elixir</h4>
+<span class="font-title-md text-sm font-bold text-secondary shrink-0">5.50 JOD</span>
+</div>
+<p class="font-body-sm text-xs text-on-surface-variant line-clamp-2 mt-0.5">
+            Fresh passionfruit nectar, wild blackberry compote, mint sprig &amp; sparkling botanical infusion.
+          </p>
+<span class="font-label-sm text-[10px] text-secondary font-semibold uppercase mt-1">Garden Signature Mocktail</span>
+</div>
+</div>
+</div>
+</section>
+<!-- VIP Occasions & Celebrations Section -->
+<section class="px-margin-mobile pt-space-lg flex flex-col gap-3">
+<div class="bg-primary text-on-primary rounded-xl p-5 shadow-lg flex flex-col gap-4">
+<div>
+<span class="font-label-sm text-secondary-fixed text-[10px] uppercase font-bold tracking-widest">Exclusive Moments</span>
+<h3 class="font-headline-sm text-headline-sm text-surface-container-lowest font-serif">Proposals, Birthdays &amp; Buyouts</h3>
+<p class="font-body-sm text-xs text-surface-container-low mt-1">
+          Turn your personal celebrations into luminous memories with bespoke floral arrangements, custom candlelit tables, and dedicated waitstaff.
+        </p>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<div class="bg-primary-container/60 rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">favorite</span>
+<div class="flex flex-col">
+<span class="font-title-md text-xs font-semibold text-surface-container-lowest">Romantic Skyline Proposals</span>
+<span class="font-body-sm text-[11px] text-surface-container-low">Private candlelit corner &amp; floral setup</span>
+</div>
+</div>
+<span class="font-label-sm text-xs text-secondary-fixed font-bold">From 75 JOD</span>
+</div>
+<div class="bg-primary-container/60 rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">cake</span>
+<div class="flex flex-col">
+<span class="font-title-md text-xs font-semibold text-surface-container-lowest">Birthday &amp; Group Banquets</span>
+<span class="font-body-sm text-[11px] text-surface-container-low">Customized mezze courses &amp; cake service</span>
+</div>
+</div>
+<span class="font-label-sm text-xs text-secondary-fixed font-bold">Inquire</span>
+</div>
+</div>
+<a class="w-full bg-secondary text-on-secondary py-3 rounded-lg font-label-md text-label-md uppercase tracking-wider text-center active:scale-95 transition-all" href="https://wa.me/96265900000?text=Hi%20High%20Garden,%20I'd%20like%20to%20inquire%20about%20a%20private%20event">
+        Speak With Event Coordinator
+      </a>
+</div>
+</section>
+<!-- Guest Testimonials -->
+<section class="px-margin-mobile pt-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-secondary uppercase tracking-[0.16em] font-semibold text-xs">Verified Guests</span>
+<div class="flex items-center gap-0.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Review 1 -->
+<div class="bg-surface-container rounded-xl p-4 flex flex-col gap-2 shadow-sm">
+<p class="font-body-md text-sm italic text-primary">
+          "The best rooftop breakfast in Amman without question. The green thyme manaqeesh baked fresh right there and the morning breeze over the 5th Circle make it magic."
+        </p>
+<div class="flex items-center justify-between text-xs pt-1">
+<span class="font-title-md text-xs font-semibold text-primary">Tariq R.</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Google Local Guide · Amman</span>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container rounded-xl p-4 flex flex-col gap-2 shadow-sm">
+<p class="font-body-md text-sm italic text-primary">
+          "Booked the edge table for our anniversary. Service was remarkably attentive and the herb tenderloin was sublime. Truly feels like a secluded botanical oasis."
+        </p>
+<div class="flex items-center justify-between text-xs pt-1">
+<span class="font-title-md text-xs font-semibold text-primary">Sarah &amp; Luke M.</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Verified TripAdvisor Review</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Location, Valet & Hours -->
+<section class="px-margin-mobile pt-space-lg pb-space-lg flex flex-col gap-3">
+<div>
+<span class="font-label-sm text-secondary uppercase tracking-[0.16em] font-semibold text-xs">Plan Your Visit</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-serif">5th Circle, Jabal Amman</h3>
+</div>
+<!-- Map representation -->
+<div class="w-full h-44 rounded-xl bg-surface-container-high bg-cover bg-center shadow-sm relative overflow-hidden" data-location="5th Circle, Jabal Amman, Amman, Jordan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuABqZrM_krUjDymDLfr91YLG_YUvzEF7DG0hjCFh9-ygNh98ev01XIcvrTGUZaYKTYhlgorA-kdRS_iMeb-EEVm7Ygj4YDL8CZ3sDs6DVBJszrYM6cqgYdZ2axGchadxbQrFAOJoDoFV3Ma05eJfMNGwZeBOqRunnRN8wCO41ibPO-wU3z268CAd0Lo1_V8kOf0l2YLqu7dJOvLS_x_kZ1lAPtpgoQBAlQRrsxgaK5q')">
+<div class="absolute inset-0 bg-primary/20"></div>
+<div class="absolute bottom-3 left-3 bg-surface/95 backdrop-blur-md px-3 py-1.5 rounded-lg flex items-center gap-2 shadow-md">
+<span class="material-symbols-outlined text-secondary text-[18px]">location_on</span>
+<span class="font-label-sm text-xs font-bold text-primary">5th Circle Rooftop Tower</span>
+</div>
+</div>
+<!-- Details Card -->
+<div class="bg-surface-container rounded-xl p-4 flex flex-col gap-3 shadow-sm">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">directions_car</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-sm font-semibold text-primary">Complimentary Valet Parking</span>
+<span class="font-body-sm text-xs text-on-surface-variant">Curbside valet attendants ready upon arrival at main tower lobby.</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[18px]">access_time</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-sm font-semibold text-primary">Opening Hours</span>
+<span class="font-body-sm text-xs text-on-surface-variant">Open Daily: 9:00 AM – 1:00 AM</span>
+<span class="font-body-sm text-[11px] text-secondary font-semibold">Breakfast &amp; Manaqeesh: 9:00 AM – 2:00 PM</span>
+</div>
+</div>
+<div class="pt-2 flex items-center gap-2">
+<a class="flex-1 bg-primary text-on-primary py-2.5 px-3 rounded-lg font-label-sm text-xs uppercase tracking-wider text-center flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-all" href="https://maps.google.com" target="_blank">
+<span class="material-symbols-outlined text-[16px]">navigation</span>
+<span>Google Maps Directions</span>
+</a>
+<a class="bg-surface-container-highest text-primary py-2.5 px-4 rounded-lg font-label-sm text-xs uppercase tracking-wider text-center flex items-center justify-center gap-1 active:scale-95 transition-all" href="tel:+96265900000">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>Call Desk</span>
+</a>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple interactive micro-interaction for Seating Zone chips
+  document.addEventListener('DOMContentLoaded', () => {
+    const chips = document.querySelectorAll('.zone-pill');
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c => {
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        chip.classList.add('bg-primary', 'text-on-primary');
+      });
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-8px_24px_-4px_rgba(28,53,36,0.08)]" data-active-classes="text-secondary"><div class="relative flex items-center justify-between h-16 px-space-sm max-w-md mx-auto"><a class="flex-1 flex flex-col items-center justify-center h-full text-on-surface-variant hover:text-primary active:scale-95 transition-all" data-path="menu" href="#"><span class="material-symbols-outlined text-[22px]">restaurant_menu</span><span class="font-label-sm text-label-sm mt-1">Menu</span></a><a class="flex-1 flex flex-col items-center justify-center h-full text-on-surface-variant hover:text-primary active:scale-95 transition-all" data-path="location" href="#"><span class="material-symbols-outlined text-[22px]">location_on</span><span class="font-label-sm text-label-sm mt-1">Location</span></a><div class="relative -top-5 flex-1 flex flex-col items-center justify-center pointer-events-none"><a aria-current="page" class="pointer-events-auto flex flex-col items-center justify-center w-14 h-14 rounded-full bg-secondary shadow-[0_12px_24px_-6px_rgba(153,70,28,0.45)] hover:bg-on-secondary-container active:scale-90 transition-transform text-secondary" data-path="reserve" href="#"><span class="material-symbols-outlined text-[24px]">calendar_month</span></a><span class="font-label-sm text-[10px] tracking-wider uppercase font-bold text-secondary mt-1 pointer-events-auto">Reserve</span></div><a class="flex-1 flex flex-col items-center justify-center h-full text-on-surface-variant hover:text-primary active:scale-95 transition-all" data-path="whatsapp-concierge" href="#"><span class="material-symbols-outlined text-[22px]">chat</span><span class="font-label-sm text-label-sm mt-1">WhatsApp</span></a><a class="flex-1 flex flex-col items-center justify-center h-full text-on-surface-variant hover:text-primary active:scale-95 transition-all" data-path="events" href="#"><span class="material-symbols-outlined text-[22px]">auto_awesome</span><span class="font-label-sm text-label-sm mt-1">Events</span></a></div></nav></body></html>

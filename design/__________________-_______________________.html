@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#062010", "surface-container-lowest": "#ffffff", "surface-container": "#f0eee8", "surface": "#fcf9f3", "secondary": "#99461c", "secondary-fixed-dim": "#ffb595", "outline-variant": "#c2c8c0", "tertiary-container": "#432b00", "on-surface-variant": "#424843", "surface-bright": "#fcf9f3", "primary-fixed-dim": "#b1ceb5", "on-tertiary-fixed": "#291800", "surface-container-low": "#f6f3ed", "primary-fixed": "#ccead1", "tertiary": "#281800", "on-surface": "#1c1c18", "on-tertiary-container": "#be8f47", "on-secondary": "#ffffff", "background": "#fcf9f3", "on-tertiary-fixed-variant": "#614000", "secondary-container": "#ff9564", "secondary-fixed": "#ffdbcd", "on-secondary-container": "#762c02", "surface-container-high": "#ebe8e2", "surface-container-highest": "#e5e2dc", "tertiary-fixed": "#ffddb1", "inverse-on-surface": "#f3f0ea", "on-primary-fixed": "#072011", "on-primary-container": "#829e88", "on-tertiary": "#ffffff", "on-primary-fixed-variant": "#334c3a", "inverse-primary": "#b1ceb5", "inverse-surface": "#31312d", "on-secondary-fixed-variant": "#7a3005", "on-error": "#ffffff", "error-container": "#ffdad6", "primary-container": "#1c3524", "surface-variant": "#e5e2dc", "outline": "#737972", "on-secondary-fixed": "#360f00", "tertiary-fixed-dim": "#f2be71", "on-primary": "#ffffff", "surface-tint": "#4a6451", "on-error-container": "#93000a", "on-background": "#1c1c18", "surface-dim": "#dcdad4", "error": "#ba1a1a" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "gutter-mobile": "1rem", "space-sm": "0.5rem", "space-lg": "1.75rem", "space-xl": "3rem", "gutter": "1.5rem", "space-md": "1rem", "margin-mobile": "1.25rem", "space-2xl": "4.5rem", "margin": "3rem" }, fontFamily: { "headline-lg-mobile": ["EB Garamond"], "title-md": ["Plus Jakarta Sans"], "headline-xl": ["EB Garamond"], "headline-lg": ["EB Garamond"], "headline-sm": ["EB Garamond"], "body-md": ["Plus Jakarta Sans"], "display": ["EB Garamond"], "label-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["EB Garamond"] }, fontSize: { "headline-lg-mobile": ["30px", { "lineHeight": "38px", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "headline-xl": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }], "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }], "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-secondary-fixed-dim"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(28,53,36,0.06)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="القائمة الرئيسية" class="w-11 h-11 flex items-center justify-center rounded-lg text-primary hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[24px]">menu</span></button><a class="flex flex-col text-right" data-path="rooftop-home" href="#"><span class="font-headline-sm text-headline-sm text-primary leading-none tracking-tight">هاي جاردن</span><span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">AMMAN ROOFTOP</span></a></div><div class="flex items-center gap-space-xs"><a aria-label="اتصال بالكونسيرج" class="w-11 h-11 flex items-center justify-center rounded-lg text-primary hover:bg-surface-container transition-colors" href="tel:+96265000000"><span class="material-symbols-outlined text-[22px]">call</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ms-1"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface pb-28"><div class="flex flex-col w-full text-right" dir="rtl">
+<!-- قسم الترحيب البانورامي (Hero Section) -->
+<section class="relative px-margin-mobile pt-space-md pb-space-lg flex flex-col gap-space-md overflow-hidden">
+<!-- وسام الفخامة وتريب أدفايزر العلوي -->
+<div class="flex items-center gap-space-xs bg-surface-container-high py-1.5 px-3 rounded-full self-start shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">اختيار المسافرين 2023 • أفضل 10% عالمياً</span>
+</div>
+<!-- صورة العريشة النباتية البانورامية المشمسة -->
+<div class="relative w-full h-72 rounded-xl overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="High Garden Rooftop restaurant patio in Amman under a wooden trellis pergola with creeping vines and lush greenery overlooking the warm limestone hills of Amman under bright morning daylight with rustic wooden tables and rattan chairs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgQtXhnifiHOaPiccHCIezAGLfimXtsKUmPzR97SNkeMHakE57PSqIb4VfrbZ7nNArnDi7ReyTMAKeEdQqMBzFg6tYcZfd6ibjMIZzcs1nuf8C-8lbFibIOwLW80zDdHgH4ZZMDNmI_UDnQMtBAuVTatcUnxV4b0i7ryy3NU_2Y2tWSJYLEEPj3xO80MtklStAH2S1MCjltMUrX7uRUDaL-xE6dMV6GyCpqVA5bXiz"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<!-- شارة الحالة المباشرة -->
+<div class="absolute top-3 right-3 flex items-center gap-1.5 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+<span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+<span class="font-label-sm text-label-sm text-primary font-bold">مفتوح الآن حتى 1:00 ص</span>
+</div>
+<!-- نصوص البانر فوق التدرج -->
+<div class="absolute bottom-3 right-3 left-3 text-on-primary flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-secondary-fixed tracking-wider uppercase">AMMAN'S BOTANICAL ROOFTOP ESCAPE</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary leading-tight font-serif">
+          الوجهة الأولى لتناول الطعام بإطلالة بانورامية وحديقة نباتية ساحرة
+        </h1>
+</div>
+</div>
+<!-- شريط إحصائيات الثقة السريعة -->
+<div class="grid grid-cols-3 gap-2 bg-surface-container-low p-3 rounded-xl">
+<div class="flex flex-col items-center justify-center text-center p-1">
+<div class="flex items-center gap-1 text-secondary">
+<span class="font-title-md text-title-md font-bold">4.8</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">+850 تقييم موثق</span>
+</div>
+<div class="flex flex-col items-center justify-center text-center p-1 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary text-[20px]">panorama</span>
+<span class="font-label-sm text-label-sm text-primary font-bold mt-0.5">360° بانوراما</span>
+</div>
+<div class="flex flex-col items-center justify-center text-center p-1">
+<span class="font-title-md text-title-md font-bold text-primary">9:00 ص</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">حتى 1:00 منتصف الليل</span>
+</div>
+</div>
+</section>
+<!-- محرك حجز الطاولات الفوري للموبايل -->
+<section class="px-margin-mobile pb-space-xl">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_12px_32px_rgba(28,53,36,0.08)] flex flex-col gap-space-md relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-primary font-bold leading-none">احجز طاولتك فوراً</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">تأكيد حجز لحظي بدون انتظار</p>
+</div>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm px-2.5 py-1 rounded-full font-bold">جلسات الغروب</span>
+</div>
+<!-- محددات الحجز السريعة -->
+<div class="grid grid-cols-2 gap-2.5">
+<!-- التاريخ -->
+<div class="flex flex-col gap-1 bg-surface-container-low p-2.5 rounded-lg active:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">اليوم والتاريخ</span>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md font-bold text-primary">الليلة، 24 مايو</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_more</span>
+</div>
+</div>
+<!-- الوقت -->
+<div class="flex flex-col gap-1 bg-surface-container-low p-2.5 rounded-lg active:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">ساعة الجلسة</span>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md font-bold text-secondary">08:30 مساءً</span>
+<span class="material-symbols-outlined text-[18px] text-outline">schedule</span>
+</div>
+</div>
+<!-- عدد الضيوف -->
+<div class="flex flex-col gap-1 bg-surface-container-low p-2.5 rounded-lg active:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">عدد الضيوف</span>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md font-bold text-primary">طاولة (شخصان)</span>
+<span class="material-symbols-outlined text-[18px] text-outline">group</span>
+</div>
+</div>
+<!-- منطقة الجلوس -->
+<div class="flex flex-col gap-1 bg-surface-container-low p-2.5 rounded-lg active:bg-surface-container transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">الموقع المفضل</span>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md font-bold text-primary">حافة الأفق 🌇</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_more</span>
+</div>
+</div>
+</div>
+<!-- اختيار المنطقة التفاعلي السريع -->
+<div class="flex gap-2 overflow-x-auto pb-1 -mx-1 px-1">
+<button class="bg-primary text-on-primary px-3 py-1.5 rounded-full font-label-sm text-label-sm whitespace-nowrap flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">deck</span> حافة الأفق المطلة
+        </button>
+<button class="bg-surface-container-high text-on-surface-variant px-3 py-1.5 rounded-full font-label-sm text-label-sm whitespace-nowrap flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">park</span> تحت العريشة النباتية
+        </button>
+<button class="bg-surface-container-high text-on-surface-variant px-3 py-1.5 rounded-full font-label-sm text-label-sm whitespace-nowrap flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_bar</span> الجلسات العالية
+        </button>
+</div>
+<!-- زر تأكيد الحجز الرئيسي -->
+<button class="w-full bg-secondary hover:bg-secondary/90 active:scale-[0.98] text-on-secondary font-label-md text-label-md py-3.5 px-4 rounded-lg flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(153,70,28,0.25)] transition-all">
+<span>تحقق وأكّد الحجز الفوري</span>
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<!-- ميزات الأمان والراحة للحجز -->
+<div class="flex items-center justify-between pt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-emerald-600">check_circle</span> تأكيد فوري عبر SMS</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-emerald-600">check_circle</span> إلغاء مجاني</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-emerald-600">check_circle</span> حجز سريع</span>
+</div>
+</div>
+</section>
+<!-- أبرز مزايا التجربة في الروف توب (Story Highlights) -->
+<section class="flex flex-col gap-space-md pb-space-xl">
+<div class="px-margin-mobile flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">سحر الطبيعة والمدينة</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-serif">لماذا هاي جاردن روف توب؟</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 تجارب فريدة</span>
+</div>
+<!-- البطاقات التمريرية الأفقية -->
+<div class="flex gap-space-sm overflow-x-auto px-margin-mobile pb-2 snap-x snap-mandatory">
+<!-- بطاقة 1: الحديقة النباتية -->
+<div class="min-w-[260px] max-w-[270px] snap-center bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+<div class="h-44 relative">
+<img alt="جدار نباتي وشعار مضيء هاي جاردن" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATaDcI0i6Y9S66fVxOo8HIJgkXpTgwx_BzOjEb5aBXwILXTedj-liaVrFcZhrFnvPxpTtIHbT_Ns_PLmDcWxZ8i6f-MNq1Si3lAiSqNed9MXJPZkDjOqneeHye2I526FgkgZ-eBSUq3tBQxSGeVLflCE-06msQpYj9_DeIqJgkhMTygdnZsaq_TEB_P5nPubKMG0rHxoDh0LF4VuMzxQWy-_4IQDA4P5tGHN6Gvzh0f20qS9uPd5lY9w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<span class="absolute top-2.5 right-2.5 bg-surface/90 text-primary font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full">واحة طبيعية</span>
+<span class="absolute bottom-2.5 right-2.5 font-headline-sm text-headline-sm text-on-primary font-serif">واحة نباتية غنّاء</span>
+</div>
+<div class="p-3.5 flex flex-col justify-between flex-1 gap-2">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            أكثر من 150 نوعاً من النباتات والأشجار المعلقة تتوزع تحت عريشة خشبية مصممة هندسياً لحجب حرارة الشمس وتمرير نسيم عمّان العليل.
+          </p>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm font-bold mt-1">
+<span>استكشف الجلسات</span>
+<span class="material-symbols-outlined text-[14px]">arrow_back</span>
+</div>
+</div>
+</div>
+<!-- بطاقة 2: أجواء الغروب والشيشة والمساء -->
+<div class="min-w-[260px] max-w-[270px] snap-center bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+<div class="h-44 relative">
+<img alt="أجواء الغروب ومقاعد الروف توب" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2ut0QKiweXSJWoCV29CW5uHfyTwHyzcZXOJwZ9POYq0IaVs9LEr5ZohzdkXINXKPUcvNEdlchsU8Lu0KEZ8joTUC0ojF2c4orRKJPrLfjdaD4MbcMl71acj-4_382SubEwkyGAOfDlzn7QzlysOMRF_eK5AKFIiRm9B62JAXI7xQsRdvi6TAa5PrDwc0OGuebn9T-_njOb3SfHC0EmUYZfZ9PzxY-ykwha7aBlwO0fQhEExkqEJXOAg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<span class="absolute top-2.5 right-2.5 bg-secondary text-on-secondary font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full">جلسات الغروب</span>
+<span class="absolute bottom-2.5 right-2.5 font-headline-sm text-headline-sm text-on-primary font-serif">سحر المغيب والأضواء</span>
+</div>
+<div class="p-3.5 flex flex-col justify-between flex-1 gap-2">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            لحظات تحول أفق عمّان إلى لوحة ذهبية دافئة، مصحوبة بأنغام الـ Chillout الهادئة والشيشة الفاخرة بنكهات طبيعية مميزة.
+          </p>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm font-bold mt-1">
+<span>برنامج الغروب</span>
+<span class="material-symbols-outlined text-[14px]">arrow_back</span>
+</div>
+</div>
+</div>
+<!-- بطاقة 3: مطبخ الفرن الحجري -->
+<div class="min-w-[260px] max-w-[270px] snap-center bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+<div class="h-44 relative">
+<img alt="المطبخ والمأكولات المشوية على الحجر" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7sN2rJ4kI6QK5m8AVrXV0b60FJDjCN36XJ6yd37KnCbQll4Szep1U2Hv7kUTMw_rExz2lo_hFqCQRda4Pg-bqPzJz6N2J0SdAILgqi60GdSosJhD0Kn9PI7CiDy9PYsqXUSYe7Im4N_1y1HLXl3E-dCRujtfcpELH9dzr8lLRAmzQuAtJzsrwMRymYk7oxtX1vqcyKQOysu6KDr90hXlavcFqnEJ11RZm0EnU7SWiCESEvvJvRrk0lQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<span class="absolute top-2.5 right-2.5 bg-surface/90 text-primary font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full">نكهات عالمية</span>
+<span class="absolute bottom-2.5 right-2.5 font-headline-sm text-headline-sm text-on-primary font-serif">مطبخ الفرن الحجري</span>
+</div>
+<div class="p-3.5 flex flex-col justify-between flex-1 gap-2">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            فنون الطهي المفتوح على ألسنة اللهب، من المخبوزات الحية الصباحية إلى شرائح الستيك الفاخرة المتبلة بالأعشاب البرية.
+          </p>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm font-bold mt-1">
+<span>تصفح النكهات</span>
+<span class="material-symbols-outlined text-[14px]">arrow_back</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- إبداعات الطهي فوق السحاب (Culinary Highlights) -->
+<section class="px-margin-mobile pb-space-xl flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">سفرة غنية ونكهات مبتكرة</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-serif">أبرز أطباق هاي جاردن الحصرية</h2>
+</div>
+<!-- بطاقة فطور الصباح والمناقيش الحية -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md">
+<div class="relative h-48 w-full">
+<img class="w-full h-full object-cover" data-alt="Traditional lavish Middle Eastern breakfast spread on a rustic wooden table at High Garden Rooftop Amman including hummus garnished with chickpeas, fresh labneh, stuffed grape leaves, warm pita bread, and aromatic mint tea in ceramic cups" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFvONNAUy791K_AvRAmB8dqah3icvapttwG1A8JabGw-tZR7I0FBePtxXBEOlCqkhWPx9KRR3Li_lYlFsKG80YQW8a2YqLtBVbz5hYPTWCfgh14ygdKb5Hge4tnIYUbOZokcQkeUU_oadUEXRTn_4U_kxEXi7V0PfcE7NKG-K_XMXjvD6FkdA_HKn_5j9KXLVasTel5aqXA9kDgDn5boR-B6aq-vkyhukSpChO7g64"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/85 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 right-3 left-3 text-on-primary">
+<span class="bg-secondary text-on-secondary px-2 py-0.5 rounded text-label-sm font-label-sm font-bold">يقدم يومياً 9:00 ص - 1:00 م</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary font-serif mt-1">فطور الصباح ومناقيش الفرن الحجري</h3>
+</div>
+</div>
+<!-- قائمة المناقيش الشهية -->
+<div class="p-3.5 flex flex-col gap-2.5">
+<div class="flex justify-between items-center py-1.5 bg-surface-container-low px-2.5 rounded-lg">
+<div>
+<h4 class="font-body-md text-body-md font-bold text-primary">منقوشة زعتر أخضر وجبنة حلوم</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">مخبوزة بفرن الحجر مع زيت زيتون كفرسوم</p>
+</div>
+<span class="font-title-md text-title-md font-bold text-secondary">4.00 د.أ</span>
+</div>
+<div class="flex justify-between items-center py-1.5 bg-surface-container-low px-2.5 rounded-lg">
+<div>
+<h4 class="font-body-md text-body-md font-bold text-primary">جبنة قشقوان وديك رومي مدخن</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">مع لمسة ريحان طازج وطماطم مشوية</p>
+</div>
+<span class="font-title-md text-title-md font-bold text-secondary">4.50 د.أ</span>
+</div>
+<div class="flex justify-between items-center py-1.5 bg-surface-container-low px-2.5 rounded-lg">
+<div>
+<h4 class="font-body-md text-body-md font-bold text-primary">منقوشة زعتر بلدي أصيل وزيت بكر</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">خلطة التوابل الأردنية التراثية مع السمسم</p>
+</div>
+<span class="font-title-md text-title-md font-bold text-secondary">3.00 د.أ</span>
+</div>
+<div class="flex justify-between items-center py-1.5 bg-surface-container-low px-2.5 rounded-lg">
+<div>
+<h4 class="font-body-md text-body-md font-bold text-primary">جبنة حلوم وطماطم كرزية مشوية</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">مع رشة نعناع مجفف وزيتون أسود مفروم</p>
+</div>
+<span class="font-title-md text-title-md font-bold text-secondary">4.00 د.أ</span>
+</div>
+</div>
+</div>
+<!-- شبكة أطباق الغداء والعشاء -->
+<div class="grid grid-cols-1 gap-space-sm">
+<!-- طبق 1: تندرلوين الستيك -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-24 h-24 rounded-lg overflow-hidden shrink-0">
+<img alt="تندرلوين بصلصة زبدة الأعشاب" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7sN2rJ4kI6QK5m8AVrXV0b60FJDjCN36XJ6yd37KnCbQll4Szep1U2Hv7kUTMw_rExz2lo_hFqCQRda4Pg-bqPzJz6N2J0SdAILgqi60GdSosJhD0Kn9PI7CiDy9PYsqXUSYe7Im4N_1y1HLXl3E-dCRujtfcpELH9dzr8lLRAmzQuAtJzsrwMRymYk7oxtX1vqcyKQOysu6KDr90hXlavcFqnEJ11RZm0EnU7SWiCESEvvJvRrk0lQ"/>
+</div>
+<div class="flex flex-col justify-between flex-1 h-full py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="font-body-md text-body-md font-bold text-primary">تندرلوين بزبدة الأعشاب</h4>
+<span class="font-body-md text-body-md font-bold text-secondary">18.50 د.أ</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-0.5">شريحة لحم بقر بلاك أنجوس مشوية مع البطاطا المهروسة وصلصة الثوم المعمر البري.</p>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm mt-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">whatshot</span>
+<span>الأكثر طلباً في العشاء</span>
+</div>
+</div>
+</div>
+<!-- طبق 2: أصابع الدجاج المقرمشة -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-24 h-24 rounded-lg overflow-hidden shrink-0">
+<img alt="أصابع الدجاج الذهبية المقرمشة" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIwEemsLXBOaYU_iFkebqXRX7ThOCEIR6WJW4LMNpTMqjM9QaaAOppTQA72pFMve_aTsvvI6EEHcdcaM-4qKNCtUoBsICb1FJCdMPSpiTm3F_MQmue6QJFAQdNYmNEIkyZbQxAaP8DZPuMDkExEOMLcllluG8i5iRy3VWpTEh6qhxRgTVLYnpq5XxtgK3rX1cX4qS37tTGTsK7O0XoKJMq5bInsNguoFAwbbbY1YW_rqP0bKhAec8CBg"/>
+</div>
+<div class="flex flex-col justify-between flex-1 h-full py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="font-body-md text-body-md font-bold text-primary">أصابع الدجاج الذهبية</h4>
+<span class="font-body-md text-body-md font-bold text-secondary">7.50 د.أ</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-0.5">قطع صدور دجاج طرية متبلة بخلطة الأعشاب المقرمشة مع صوص الخردل والعسل والتغميسة الخاصة.</p>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm mt-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">thumb_up</span>
+<span>مقبلات مشاركة مثالية</span>
+</div>
+</div>
+</div>
+<!-- طبق 3: موكتيل إكسير هاي جاردن -->
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-sm flex items-center gap-3">
+<div class="w-24 h-24 rounded-lg overflow-hidden shrink-0">
+<img alt="موكتيل إكسير هاي جاردن النباتي" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDix_tZ5sy2NaXKYLMIG6DZ4yK1M_PN9rSmLxv3HTsm8-kUuy8Ms8kteI5oSSxnXi4eEADC1rAPksllP5FruOSU7WBkUSpiSEwehgGefJBHfXGBsQlPjaf3QpPgzYUQnviAcmKL4G5-C-az6pyeJn2TBzY2ureMPWghLlCW6seiE6BwMqNZnVlOxwAt8_OjwteJ0W-bOGxHUzzFz333Ke-1D5xCroHR1izOJ7vrHLFEsPHdBkLBoWJrFw"/>
+</div>
+<div class="flex flex-col justify-between flex-1 h-full py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="font-body-md text-body-md font-bold text-primary">إكسير هاي جاردن النباتي</h4>
+<span class="font-body-md text-body-md font-bold text-secondary">5.50 د.أ</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-0.5">عصير توت العليق الطازج مع ماء الزهر، الريحان العطري، وشرائح الليمون الأخضر المنعش.</p>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm mt-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">local_bar</span>
+<span>المشروب التوقيعي المميز</span>
+</div>
+</div>
+</div>
+</div>
+<!-- أزرار استعراض القائمة كاملة -->
+<div class="flex gap-2">
+<a class="flex-1 bg-surface-container-high hover:bg-surface-container-highest text-primary py-3 rounded-lg font-label-md text-label-md text-center flex items-center justify-center gap-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+<span>قائمة الطعام الكاملة (PDF)</span>
+</a>
+<a class="flex-1 bg-secondary text-on-secondary py-3 rounded-lg font-label-md text-label-md text-center flex items-center justify-center gap-1.5 shadow-sm" href="#">
+<span class="material-symbols-outlined text-[18px]">table_restaurant</span>
+<span>حجز طاولة لتناول الطعام</span>
+</a>
+</div>
+</section>
+<!-- المصداقية والشهرة العالمية (Tripadvisor Banner & Testimonials) -->
+<section class="px-margin-mobile pb-space-xl">
+<div class="bg-primary text-on-primary rounded-2xl p-space-md shadow-xl relative overflow-hidden flex flex-col gap-space-md">
+<!-- إشعاع جمالي خلفي خافت -->
+<div class="absolute -top-12 -left-12 w-48 h-48 rounded-full bg-secondary/20 blur-2xl"></div>
+<!-- رأسية البطاقة مع شارة تريب أدفايزر -->
+<div class="flex items-center justify-between z-10">
+<div>
+<span class="text-tertiary-fixed font-label-sm text-label-sm font-bold tracking-wider">RECOGNITION OF EXCELLENCE</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary font-serif">ضمن أفضل 10% من المطاعم عالمياً</h3>
+</div>
+<div class="w-16 h-16 rounded-xl bg-surface-container-lowest/10 p-1 flex items-center justify-center shrink-0">
+<img class="w-full h-full object-contain" data-alt="Tripadvisor Travelers Choice 2023 green award seal badge logo top 10 percent restaurants worldwide" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpCG6DVFH9M1lj24XXi7aE_fTdH3KMmB9TSveMJiJjPAADHvSlXyxBu6kCu4kvNFz_lTYlzLAiYEUR2xBGBJv8Tp3WqczGqhp2ZUVae7zkOFYxGnH5ueCYdfbjB0Q1SYqfNX5CaoHCnPLWznqIK-y_WYOzntW4X0IoPV5mTM-hXkCGBMRl2cGn8oppBrmALeV7rqCtKPcsS9eLPUgkk6L4_x4PSFlaL-uDlTPWZyxy"/>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed z-10">
+        فخورون بحصولنا المستمر على جائزة Travellers' Choice من موقع Tripadvisor العالمي لعام 2023، بناءً على آراء وتقييمات زوار عمّان وأهاليها.
+      </p>
+<!-- آراء الضيوف المختارة للموبايل -->
+<div class="flex flex-col gap-2.5 z-10">
+<div class="bg-primary-container/80 p-3 rounded-xl flex flex-col gap-1.5 backdrop-blur-sm">
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md font-bold text-on-primary">طارق الرواشدة</span>
+<div class="flex text-tertiary-fixed text-[14px]">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">"أجمل روف توب في جبل عمّان بلا منازع! الجلسة وقت الغروب خيالية وخدمة الفاليه سريعة جداً. ستيك التندرلوين طري ولذيذ للغاية."</p>
+<span class="font-label-sm text-label-sm text-on-primary-container">تمت الزيارة في مايو 2024</span>
+</div>
+<div class="bg-primary-container/80 p-3 rounded-xl flex flex-col gap-1.5 backdrop-blur-sm">
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md font-bold text-on-primary">سارة ولوك (زوار من بريطانيا)</span>
+<div class="flex text-tertiary-fixed text-[14px]">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">"The best botanical brunch in Jordan! The warm fresh flatbreads straight from the stone oven with mountain thyme were incredible."</p>
+<span class="font-label-sm text-label-sm text-on-primary-container">تقييم معتمد من Tripadvisor</span>
+</div>
+</div>
+</div>
+</section>
+<!-- المناسبات والجلسات الخاصة (VIP & Celebrations) -->
+<section class="px-margin-mobile pb-space-xl flex flex-col gap-space-md">
+<div class="flex justify-between items-end">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">لحظات لا تُنسى</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-serif">حفلات ومناسبات خاصة</h2>
+</div>
+<a class="font-label-sm text-label-sm text-secondary font-bold flex items-center gap-0.5" href="#">
+<span>تنسيق خاص</span>
+<span class="material-symbols-outlined text-[14px]">arrow_back</span>
+</a>
+</div>
+<!-- شبكة كروت المناسبات -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="bg-surface-container-low p-3.5 rounded-xl flex flex-col gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-primary">عروض الزواج الرومانسية</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">طاولة خاصة بإطلالة حافة الأفق مع باقة ورد وإضاءة شموع دافئة.</p>
+</div>
+<div class="bg-surface-container-low p-3.5 rounded-xl flex flex-col gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">celebration</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-primary">أعياد الميلاد والمفاجآت</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">قالب كيك مصمم خصيصاً مع موسيقى احتفالية منسقة.</p>
+</div>
+<div class="bg-surface-container-low p-3.5 rounded-xl flex flex-col gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">corporate_fare</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-primary">عشاء الشركات والوفود</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">قوائم عشاء مخصصة ومشروبات ترحيبية راقية في مساحة هادئة.</p>
+</div>
+<div class="bg-surface-container-low p-3.5 rounded-xl flex flex-col gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary/15 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">domain</span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-primary">حجز الروف توب بالكامل</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">خصوصية مطلقة لفعالياتك الكبرى بطاقة استيعابية حتى 200 ضيف.</p>
+</div>
+</div>
+<!-- زر التواصل المباشر بالواتساب للمناسبات -->
+<a class="w-full bg-surface-container-high hover:bg-surface-container-highest text-primary p-3 rounded-lg flex items-center justify-center gap-2 font-label-md text-label-md transition-colors" href="https://wa.me/96265000000">
+<span class="material-symbols-outlined text-[20px] text-emerald-600">chat</span>
+<span>تحدث مباشرة مع منسق الحفلات عبر واتساب</span>
+</a>
+</section>
+<!-- الموقع وساعات العمل والوصول (Location & Valet) -->
+<section class="px-margin-mobile pb-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">سهولة الوصول والراحة</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-serif">الموقع وخدمة اصطفاف السيارات</h2>
+</div>
+<!-- خريطة وتفاصيل الموقع -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+<div class="w-full h-44 bg-cover bg-center relative" data-location="Amman, 5th Circle, Jordan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAG3FovmNPEBcfGEk1K8XNUnrjg0J1Im7Xa3SnoVDknAmjFove7s_boVU81S7WdiVp_ZtPihuC8zHauhVTJrgJZ6JuD67oF1tFY8OnHIfxniE4miJidymdN80ykTQnrehW8hehudM-0uV2cldxAc2WMjyu0Or9adhwaVoj2fsXqrLcWtL9kFi514gVcjhq8NKS73MmAIQwBBHhBmA71kzqmuivYDEaPZBRKfUw0ctup')">
+<div class="absolute bottom-2.5 right-2.5 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-primary font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">pin_drop</span>
+<span>الدوار الخامس، جبل عمّان</span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary/15 flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">local_parking</span>
+</div>
+<div>
+<h4 class="font-body-md text-body-md font-bold text-primary">خدمة اصطفاف سيارات مجانية (فاليه)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">فريق الفاليه بانتظارك عند المدخل الرئيسي للبرج مباشرة دون عناء البحث عن موقف.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary/15 flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">access_time</span>
+</div>
+<div>
+<h4 class="font-body-md text-body-md font-bold text-primary">ساعات العمل اليومية</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">السبت - الجمعة: من الساعة 9:00 صباحاً حتى الساعة 1:00 بعد منتصف الليل.</p>
+</div>
+</div>
+<!-- أزرار الاتجاهات والمكالمة -->
+<div class="flex gap-2 pt-2">
+<a class="flex-1 bg-primary text-on-primary py-2.5 px-3 rounded-lg font-label-md text-label-md text-center flex items-center justify-center gap-1.5 shadow-sm" href="#">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>فتح في خرائط Google</span>
+</a>
+<a class="bg-surface-container-high text-primary w-12 h-10 rounded-lg flex items-center justify-center" href="tel:+96265000000">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- دعوة أخيرة للحجز مبهجة وسريعة -->
+<section class="px-margin-mobile pb-space-lg">
+<div class="bg-secondary text-on-secondary rounded-2xl p-space-md flex flex-col items-center text-center gap-space-sm shadow-xl relative overflow-hidden">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest/15 flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-[28px] text-on-secondary">deck</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-secondary font-serif">هل تخطط لجلسة الغروب الليلة؟</h3>
+<p class="font-body-sm text-body-sm text-secondary-fixed leading-relaxed max-w-xs">
+        طاولات الواجهة البانورامية في الروف توب تمتلئ بسرعة. احجز الآن لضمان موقعك الاستثنائي بين السماء وأشجار الحديقة.
+      </p>
+<button class="mt-2 bg-surface text-secondary hover:bg-surface-container-lowest font-label-md text-label-md py-3 px-6 rounded-full font-bold shadow-lg active:scale-95 transition-transform">
+        احجز طاولتك في ثوانٍ الآن
+      </button>
+</div>
+</section>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_20px_rgba(28,53,36,0.08)]" data-active-classes="text-secondary font-bold"><div class="flex items-center justify-around h-20 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[64px] h-14 text-on-surface-variant hover:text-primary transition-colors gap-1" data-path="food-and-beverage-menu" href="#"><span class="material-symbols-outlined text-[22px]">restaurant_menu</span><span class="font-label-sm text-label-sm">القائمة</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-14 text-on-surface-variant hover:text-primary transition-colors gap-1" data-path="location-and-valet" href="#"><span class="material-symbols-outlined text-[22px]">near_me</span><span class="font-label-sm text-label-sm">الموقع</span></a><div class="relative -top-3 flex flex-col items-center"><a class="flex items-center justify-center w-14 h-14 rounded-full bg-secondary text-on-secondary shadow-[0_8px_20px_rgba(153,70,28,0.35)] active:scale-95 transition-transform" data-path="book-table-now" href="#"><span class="material-symbols-outlined text-[26px]">table_restaurant</span></a><span class="font-label-sm text-label-sm font-semibold text-secondary mt-1">احجز الآن</span></div><a class="flex flex-col items-center justify-center min-w-[64px] h-14 text-on-surface-variant hover:text-primary transition-colors gap-1" data-path="whatsapp-concierge" href="#"><span class="material-symbols-outlined text-[22px]">chat</span><span class="font-label-sm text-label-sm">واتساب</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-14 text-on-surface-variant hover:text-primary transition-colors gap-1" data-path="experiences-and-events" href="#"><span class="material-symbols-outlined text-[22px]">nightlife</span><span class="font-label-sm text-label-sm">الفعاليات</span></a></div></nav></body></html>
